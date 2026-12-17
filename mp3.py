@@ -7,7 +7,7 @@ window.geometry("320x260")
 
 # --- pack() is used for the window's own widgets ---
 title = tk.Label(
-    window, text="Song",
+    window, text="Songs",
     font=("Times New Roman", 18, "bold"), fg="#000000", bg="#e8eef7",
 )
 title.pack(pady=(15, 5))
