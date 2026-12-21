@@ -16,21 +16,30 @@ card = tk.Frame(window, bg="white", relief="groove", bd=2)
 card.pack(padx=20, pady=10, fill="x")
 
 # --- grid() is used inside the card (a different container) ---
-tk.Label(card, text="Teletubbies Theme Song:", bg="white").grid(row=0, column=0, sticky="e", padx=8, pady=8)
+tk.Label(card, text="Teletubbies Theme Song", bg="white").grid(row=0, column=0, sticky="e", padx=8, pady=8)
 name_entry = tk.Entry(card, width=22)
-name_entry.grid(row=0, column=1, padx=8, pady=8)
+import pygame
+pygame.mixer.init(frequency=16000)
+pygame.mixer.music.load("Teletubbies Theme Song _ CBeebies.mp3")
+pygame.mixer.music.play()
+while pygame.mixer.music.get_busy() == True:
+        continue
 
 tk.Label(card, text="Masha and the Bear Russian Alphabet Song", bg="white").grid(row=1, column=0, sticky="e", padx=8, pady=8)
 email_entry = tk.Entry(card, width=22)
-email_entry.grid(row=1, column=1, padx=8, pady=8)
+import pygame
+pygame.mixer.init(frequency=16000)
+pygame.mixer.music.load("settings.mp3")
+pygame.mixer.music.play()
+while pygame.mixer.music.get_busy() == True:
+        continue
 
-submit = tk.Button(
-    window, text="Submit",
-    font=("Arial", 12, "bold"),
-    bg="#2b6cb0", fg="white",
-    activebackground="#1a4a80", activeforeground="white",
-    cursor="hand2", padx=20, pady=4,
-)
-submit.pack(pady=10)
+tk.Label(card, text="Pickle & Peanut Outro", bg="white").grid(row=1, column=0, sticky="e", padx=8, pady=8)
+text_entry = tk.Entry(card, width=22)
+pygame.mixer.init(frequency=16000)
+pygame.mixer.music.load("Pickle & Peanut Outro_Credits.mp3")
+pygame.mixer.music.play()
+while pygame.mixer.music.get_busy() == True:
+        continue
 
 window.mainloop()
